@@ -4,3 +4,8 @@
 # Python caches
 __pycache__/
 *.pyc
+.venv/
+
+# Saved voice hours
+*.db
+*.db-journal
